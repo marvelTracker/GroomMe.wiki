@@ -1,1 +1,9 @@
-Welcome to the GroomMe wiki!
+# Welcome to GroomMe
+
+What is GroomMe ?
+
+Why ?
+
+Technology Stack ?
+
+
