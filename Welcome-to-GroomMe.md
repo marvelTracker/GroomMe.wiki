@@ -24,4 +24,4 @@ Friendly reminders will send to users to track their due resources
 
 ### Technology Stack ?
 
-Web API 2, Angular JS, Entity Framework, Unity
+Web API 2, Angular JS, Entity Framework, Unity, Bootstrap
