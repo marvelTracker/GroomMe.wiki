@@ -2,7 +2,7 @@
 
 ### What is GroomMe ?
 
-[Groom Me](http://groomme.apphb.com/app/#/) is a career development tool. 
+[Groom Me](http://groomme.apphb.com/app/#/) (Live Version) is a career development tool. 
 
 ### Features
 
