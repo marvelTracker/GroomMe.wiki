@@ -6,20 +6,19 @@
 
 ### Features
 
-****Plan New Skills
+**Plan New Skills**
 
 You can plan new skills via resources.A resource could be anything like online courses, videos, blogs, etc
 
-****Responsive UI
+**Responsive UI**
 
 Mobile friendly UI enhances the UX experience.You can use Groom Me anywhere from any device.
 
-****Track Skills
+**Track Skills**
 
 Users can track their resources by using charts, graphs, etc
 
-
-****Due Notifications
+**Due Notifications**
 
 Friendly reminders will send to users to track their due resources
 
